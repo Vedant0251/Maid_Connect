@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 602;
+    font-style: normal;;
+    line-height: 1.6;
+    color: #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.back-button {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.profile-icon img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+main {
+    margin-top: 20px;
+}
+
+h1 {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.subheading {
+    font-size: 18px;
+    color: #888;
+}
+
+.location-section {
+    margin: 20px 0;
+}
+
+.location-section label {
+    font-size: 16px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.location-section input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+}
+
+.time-slots {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.time-slot {
+    background-color: #d1c4e9;
+    border-radius: 20px;
+    padding: 15px;
+    text-align: center;
+    width: 48%;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #333;
+}
+
+h3 {
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+.service-providers {
+    display: flex;
+    flex-direction: column;
+}
+
+.provider-card {
+    display: flex;
+    align-items: center;
+    background-color: #d1c4e9;
+    border-radius: 20px;
+    padding: 15px;
+    margin-bottom: 15px;
+    height: 100px;
+}
+
+.provider-icon img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.provider-info {
+    font-size: 14px;
+}

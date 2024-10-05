@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maid Connect</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,602;1,602&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img class="logoimg" src="plug.png" alt="">Maid Connect
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#OurServices">Services</a></li>
+                <li><a href="#footer">About Us</a></li>
+                <li><a href="#footer">Contact</a></li>
+            </ul>
+            
+            <a href="/home/comp/Downloads/Mini-Project" class="cta-btn">Book a Maid</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Find Trusted Maids for Your Home</h1>
+            <p>We connect you with professional, reliable maids for all your cleaning needs.</p>
+            <br><br>
+            <a href="#" class="hero-btn">Get Started</a>
+        </div>
+    </section>
+
+    <section id="OurServices" class="services">
+        <h2>Our Services</h2>
+        <div class="service-cards">
+            <div class="card">
+                <a class="card-link" href="cooking-services.html">
+                    <h3>Cooking Services</h3>
+                    <img class="image" src="cooking.png" alt="">
+                    <p>Enjoy delicious home-cooked meals prepared by professional chefs.</p>
+                </a>
+            </div>
+            <div class="card">
+                <a class="card-link" href="cleaning-services.html">
+                    <h3>Cleaning Services</h3>
+                    <img class="image" src="cleaning.png" alt="">
+                    <p>Thorough cleaning for your home, customized to your needs.</p>
+                </a>
+            </div>
+            <div class="card">
+                <a class="card-link" href="washing-services.html">
+                    <h3>Washing Services</h3>
+                    <img class="image" src="washing.png" alt="">
+                    <p>Get your laundry done efficiently with our expert washing services.</p>
+                </a>
+            </div>
+            <div class="card">
+                <a class="card-link" href="japa-services.html">
+                    <h3>JAPA Services</h3>
+                    <img class="image" src="japa.png" alt="">
+                    <p>We provide postpartum care and assistance for new mothers.</p>
+                </a>
+            </div>
+            <div class="card">
+                <a class="card-link" href="fullday-services.html">
+                    <h3>Full-Day Services</h3>
+                    <img class="image" src="24-7.png" alt="">
+                    <p>Comprehensive maid services available throughout the day.</p>
+                </a>
+            </div>
+            <div class="card">
+                <a class="card-link" href="nanny-services.html">
+                    <h3>Nanny Services</h3>
+                    <img class="image" src="baby-stroller.png" alt="">
+                    <p>Trustworthy childcare services to take care of your little ones.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+    <div id="footer">
+    <footer>
+        <p>&copy; 2024 Maid Connect. All Rights Reserved.</p>
+    </footer></div>
+</body>
+</html>

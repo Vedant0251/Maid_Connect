@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Booking Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e6e6fa;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            min-height: 1200px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #4b0082;
+            margin-bottom: 20px;
+        }
+
+        form {
+            background-color: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+            width: 60%;
+            box-sizing: border-box;
+        }
+
+        label {
+            display: block;
+            color: #4b0082;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .required:after {
+            content: " *";
+            color: red;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="tel"],
+        input[type="date"],
+        select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 14px;
+            color: #4b0082;
+            margin-bottom: 30px; 
+        }
+
+        select {
+            color: #4b0082;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            background-color: #4b0082;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #9370db;
+        }
+
+       
+        .location-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px; 
+        }
+
+        .location-field {
+            flex: 1 1 calc(50% - 30px); 
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Reduce width of the Pincode box */
+        #pincode {
+            width: 50%; /* Custom width for pincode field */
+        }
+
+        /* Adjusting for smaller screens */
+        @media (max-width: 768px) {
+            .location-field {
+                flex: 1 1 100%; /* Full width on smaller screens */
+            }
+
+            #pincode {
+                width: 100%; /* Full width on smaller screens */
+            }
+        }
+
+        .services label {
+            display: block;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <form action="submit_booking.php" method="POST" class="form1">
+        <h2>Service Booking Form</h2>
+
+        <label for="name" class="required">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="contact" class="required">Contact Number:</label>
+        <input type="tel" id="contact" name="contact" pattern="[0-9]{10}" placeholder="Enter 10-digit number" required>
+
+        <label for="date" class="required">Date of Booking:</label>
+        <input type="date" id="date" name="date" required>
+
+        <label for="time" class="required">Preferred Time Slot:</label>
+        <select id="time" name="time" required>
+            <option value="">Select a Time Slot</option>
+            <option value="8am-10am">8 AM - 10 AM</option>
+            <option value="10am-12pm">10 AM - 12 PM</option>
+            <option value="12pm-2pm">12 PM - 2 PM</option>
+            <option value="2pm-4pm">2 PM - 4 PM</option>
+            <option value="4pm-6pm">4 PM - 6 PM</option>
+            <option value="6pm-8pm">6 PM - 8 PM</option>
+        </select>
+
+        <label for="location" class="required">Location:</label>
+        <div class="location-grid">
+            <div class="location-field">
+                <label for="roomNo" class="required">Room No.</label>
+                <input type="text" id="roomNo" name="roomNo" placeholder="Room No." required>
+            </div>
+            <div class="location-field">
+                <label for="building" class="required">Building</label>
+                <input type="text" id="building" name="building" placeholder="Building" required>
+            </div>
+            <div class="location-field">
+                <label for="street" class="required">Street</label>
+                <input type="text" id="street" name="street" placeholder="Street" required>
+            </div>
+            <div class="location-field">
+                <label for="area" class="required">Area</label>
+                <input type="text" id="area" name="area" placeholder="Area" required>
+            </div>
+            <div class="location-field">
+                <label for="district" class="required">District</label>
+                <input type="text" id="district" name="district" placeholder="District" required>
+            </div>
+            <div class="location-field">
+                <label for="state" class="required">State</label>
+                <input type="text" id="state" name="state" placeholder="State" required>
+            </div>
+            <div class="location-field">
+                <label for="pincode" class="required">Pincode</label>
+                <input type="text" id="pincode" name="pincode" placeholder="Pincode" required>
+            </div>
+        </div>
+
+        <label for="services" class="required">Select Services:</label>
+        <div class="services">
+            <label><input type="checkbox" name="services" value="nanny"> Nanny</label>
+            <label><input type="checkbox" name="services" value="cleaning"> Cleaning</label>
+            <label><input type="checkbox" name="services" value="japa_maid"> Japa Maid</label>
+            <label><input type="checkbox" name="services" value="cooking"> Cooking</label>
+            <label><input type="checkbox" name="services" value="full_day_services"> Full Day Services</label>
+        </div>
+
+        <input type="submit" value="Book Now">
+    </form>
+</body>
+</html>

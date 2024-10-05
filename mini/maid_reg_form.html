@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<style>
+    body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f9f9f9;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    max-width: 67%; /* Increased width for more compact layout */
+    margin: auto;
+}
+
+.form-row {
+    display:inline-flexbox;
+    justify-content:space-between;
+    flex-wrap: wrap; /* Allow wrapping for smaller screens */
+}
+
+.form-group {
+    flex: 1; /* Allow equal spacing for elements */
+    min-width: 50px; /* Minimum width for form fields */
+    margin-right: 0px; /* Spacing between fields */
+}
+
+.form-group:last-child {
+    margin-right: 0; /* Remove margin for last element */
+}
+
+label {
+    display: inline-flexbox;
+    margin: 5px 0;
+    font-weight: bold;
+}
+
+
+input[type="text"],
+input[type="tel"],
+input[type="number"],
+select,
+textarea,
+input[type="file"] {
+    width:fit-content;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Ensure padding doesn't affect width */
+}
+
+textarea {
+    height: 80px; /* Set a specific height for textareas */
+    resize:none; /* Prevent resizing */
+}
+
+input[type="checkbox"] {
+    margin-right: 7px;
+}
+
+input[type="submit"] {
+    background-color: #4CAF50; /* Green background */
+    color: white; /* White text */
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+input[type="submit"]:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
+
+input[type="number"]{
+    width:80px;
+}
+
+input[type='text']{
+    width:130px;
+}
+
+#streetAddress{
+    width:auto;
+}
+
+#zipCode{
+    width:10%;
+}
+
+</style>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Form</title>
+   <link rel="stylesheet" href="maid_reg_form.css">   <!--Optional CSS file -->
+</head>
+<body>
+
+<h2>Application Form</h2>
+<form action="submit.php" method="POST" enctype="multipart/form-data">
+
+    <div class="form-row">
+        <span class="form-group">
+            <label for="fullName">Full Name:</label>
+            <input type="text" id="fullName" name="fullName" required>
+        </span>
+        <span class="form-group">
+            <label for="mobileNumber">Mobile Number:</label>
+            <input type="tel" id="mobileNumber" name="mobileNumber" required>
+        </span>
+    </div>
+    
+
+    <div class="form-group">
+        <label>Category:</label><br>
+        <input type="checkbox" id="maid" name="category[]" value="Maid">
+        <label for="maid">Maid</label>
+        <input type="checkbox" id="cook" name="category[]" value="Cook">
+        <label for="cook">Cook</label>
+        <input type="checkbox" id="babySitter" name="category[]" value="Baby Sitter">
+        <label for="babySitter">Baby Sitter</label>
+        <input type="checkbox" id="laundry" name="category[]" value="Laundry">
+        <label for="laundry">Laundry</label>
+        <input type="checkbox" id="patientCare" name="category[]" value="Patient Care">
+        <label for="patientCare">Patient Care</label>
+        <input type="checkbox" id="elderCare" name="category[]" value="Elder Care">
+        <label for="elderCare">Elder Care</label>
+        <input type="checkbox" id="japaMaid" name="category[]" value="Japa Maid">
+        <label for="japaMaid">Japa Maid</label>
+        <input type="checkbox" id="houseKeeping" name="category[]" value="House Keeping">
+        <label for="houseKeeping">House Keeping</label>
+    </div>
+
+    <div class="form-row">
+        <span class="form-group">
+            <label for="maritalStatus">Marital Status:</label>
+            <select id="maritalStatus" name="maritalStatus" required>
+                <option value="">Select...</option>
+                <option value="Married">Married</option>
+                <option value="Unmarried">Unmarried</option>
+                <option value="Separated">Separated</option>
+                <option value="Widow">Widow</option>
+            </select>
+        </span>
+        <span class="form-group">
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" required>
+        </span>
+    </div>
+
+    <div class="form-row">
+        <span class="form-group">
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender" required>
+                <option value="">Select...</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Others">Others</option>
+            </select>
+        </span>
+        <span class="form-group">
+            <label for="religion">Religion:</label>
+            <input type="text" id="religion" name="religion" required>
+        </span>
+    </div>
+
+    <div class="form-group">
+        <div id="homeaddress"><label >Home Address:</label></div>
+        <span class="form-group">
+            <label for="roomNo">Room No:</label>
+            <input type="text" id="roomNo" name="roomNo" required>
+        </span>
+        <span class="form-group">
+            <label for="buildingName">Building Name:</label>
+            <input type="text" id="buildingName" name="buildingName" required>
+        </span>
+        <span class="form-group">
+            <label for="area">Area:</label>
+            <input type="text" id="area" name="area" required>
+        </span>
+        <span class="form-group">
+            <label for="district">District:</label>
+            <input type="text" id="district" name="district" required>
+        </span>
+        <span class="form-group">
+            <label for="city">City:</label>
+            <input type="text" id="city" name="city" required>
+        </span>
+        <span class="form-group">
+            <label for="state">State:</label>
+            <input type="text" id="state" name="state" required>
+        </span>
+        <span class="form-group">
+            <label for="zipCode">Zip Code:</label>
+            <input type="text" id="zipCode" name="zipCode" required>
+        </span>
+    </div>
+
+    <div class="form-row">
+        <span class="form-group">
+            <label for="education">Education:</label>
+            <input type="text" id="education" name="education" required>
+        </span>
+        <span class="form-group">
+            <label for="workLocation">Preferable Work Location:</label>
+            <input type="text" id="workLocation" name="workLocation" required>
+        </span>
+    </div>
+
+    <div class="form-row">
+        <span class="form-group">
+            <label for="salary">Preferable Salary:</label>
+            <input type="number" id="salary" name="salary" required>
+        </span>
+        <span class="form-group">
+            <label for="experience">Work Experience:</label>
+            <input type="text" id="experience" name="experience" required>
+        </span>
+    </div>
+
+    <div class="form-row">
+        <span class="form-group">
+            <label for="aadharNumber">Aadhar Card Number:</label>
+            <input type="text" id="aadharNumber" name="aadharNumber" required>
+        </span>
+    </div>
+
+    <div class="form-row">
+        <span class="form-group">
+            <label for="uploadAadhar">Upload Aadhar Card:</label>
+            <input type="file" id="uploadAadhar" name="uploadAadhar" accept=".pdf,.jpg,.jpeg,.png" required>
+        </span>
+        <span class="form-group">
+            <label for="uploadImage">Upload Image:</label>
+            <input type="file" id="uploadImage" name="uploadImage" accept=".jpg,.jpeg,.png" required>
+        </span>
+    </div>
+
+    <div class="form-group">
+        <label for="languages">Languages You Can Speak:</label>
+        <textarea id="languages" name="languages" required></textarea>
+    </div>
+
+    <input type="submit" value="Submit">
+
+</form>
+
+</body>
+</html>
