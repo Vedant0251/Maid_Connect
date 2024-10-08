@@ -5,7 +5,7 @@ $username = "root";
 $password = "";
 $dbname  = "mini_project";
 
-$con = mqsqli_connect($server,  $username, $password,  $dbname);
+$con = mysqli_connect($server, $username, $password, $dbname);
 
 if(!$con)
 {
@@ -14,24 +14,30 @@ if(!$con)
 
 // starting the code i.e fetching the form data
 
-$full_name = $_POST['full_name'];
-$mobile_number = $_POST['mobile_number'];
+$fullName = $_POST['fullName'];
+$mobileNumber = $_POST['mobileNumber'];
 $category = $_POST['category'];
-$marital-status = $_POST['marital_status'];
+$maritalStatus = $_POST['maritalStatus'];
 $age = $_POST['age'];
 $gender = $_POST['gender'];
 $religion = $_POST['religion'];
-$home-address = $_POST['home_address'];
+$roomNo = $_POST['roomNo'];
+$buildingName =$_POST['buildingName'];
+$area =$_POST['area'];
+$district =$_POST['district'];
+$city =$_POST['city'];
+$state =$_POST['state'];
+$pinCode =$_POST['pinCode'];
 $education = $_POST['education'];
-$work-location = $_POST['work_location'];
+$workLocation = $_POST['workLocation'];
 $salary = $_POST['salary'];
-$work-experience = $_POST['work_experience'];
-$aadhar-number = $_POST['aadhar_number'];
-$aadhar-card = $_POST['aadhar_card'];
-$image = $_POST['image'];
+$experience = $_POST['experience'];
+$aadharNumber = $_POST['aadharNumber'];
+$uploadAadhar = $_POST['uploadAadhar'];
+$uploadImage = $_POST['uploadImage'];
 $languages = $_POST['languages'];
 
-$sql ="INSERT INTO `reg`(`full_name`, `mobile_number`, `category`, `marital_status`, `age`, `gender`, `religion`, `home_address`, `education`, `work_location`, `salary`, `work_experience`, `aadhar_number`, `aadhar_card`, `image`, `languages`) VALUES ('$full_name','$mobile_number','$category','$marital_status','$age','$gender','$religion','$home_address','$education','$work_location','$salary','$work_experience','$aadhar_number','$aadhar_card','$image','$languages')";
+$sql ="INSERT INTO `reg`(`fullName`, `mobileNumber`,`category`, `maritalStatus`, `age`, `gender`, `religion`, `roomNo`, `buildingName`, `area`, `district`, `city`, `state`, `pinCode`, `education`, `workLocation`, `salary`, `experience`, `aadharNumber`, `uploadAadhar`, `uploadImage`, `languages`) VALUES ('$fullName','$mobileNumber','$category','$maritalStatus','$age','$gender','$religion','$roomNo','$buildingName','$area','$district','$city','$state','$pinCode','$education','$workLocation','$salary','$experience','$aadharNumber','$uploadAadhar','$uploadImage','$languages')";
 
 $result = mysqli_query($con , $sql) ;
 
@@ -44,5 +50,17 @@ else
     echo "Error";
 }
 
+//Inserting the second table int the reg table
+/**$id=1;
+$sql="INSERT INTO reg('roomNo','buildingName','area','district','state','city','zipcode')SELECT id FROM home_address";
 
+if(!$con)
+{
+    echo "Data inserted Successfully";
+}
+else
+{
+    "Error";
+}
+**/
 ?>
