@@ -28,7 +28,33 @@
 
             <h2>Choose your service provider</h2>
             <div class="service-providers">
-                <div class="provider-card">
+                <?php
+                $server  = "localhost";
+                $username = "root";
+                $password = "";
+                $dbname  = "mini_project";
+                
+                $con = mysqli_connect($server, $username, $password, $dbname);
+                
+                if(!$con)
+                {
+                    echo "not connected";
+                }
+                $sql ="SELECT pincode FROM reg";
+
+$result = mysqli_query($con , $sql) ;
+echo $result;
+if($result)
+{
+    echo "data submitted";
+}
+else
+{
+    echo "Error";
+}
+
+                ?>
+                <!-- <div class="provider-card">
                     <div class="provider-icon">
                         <img src="woman2.png" alt="Provider Icon">
                     </div>
@@ -47,7 +73,7 @@
                         <p><strong>MRS. XXXXX XXXXX</strong></p>
                         <p>Phone: +91 XXXXX XXXXX</p>
                         <p>Age: XX</p>
-                    </div>
+                    </div> -->
                 </div>
                 <!-- Add more provider cards as needed -->
             </div>
