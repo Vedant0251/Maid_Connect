@@ -1,0 +1,13 @@
+{
+  "name": "maid-connect-mern",
+  "version": "1.0.0",
+  "description": "Maid Connect MERN Rebuild",
+  "scripts": {
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
